@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="36" viewBox="0 0 132 36" role="img" aria-label="Watch demo">
+  <rect width="100%" height="36" rx="18" fill="#0969da"/>
+  <circle cx="21" cy="18" r="7.5" stroke="white" stroke-width="1.5" fill="none"/>
+  <path d="M19 14.4v7.2l5.8-3.6Z" fill="white"/>
+  <text x="76" y="22.7" text-anchor="middle" fill="white" font-family="Arial, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="600">Watch demo</text>
+</svg>
